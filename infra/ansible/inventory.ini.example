@@ -1,0 +1,5 @@
+# Copy thành inventory.ini, thay YOUR_VM_IP bằng giá trị từ:
+# terraform output vm_public_ip
+
+[observability]
+YOUR_VM_IP ansible_user=azureuser ansible_ssh_private_key_file=~/.ssh/id_rsa

@@ -1,0 +1,4 @@
+flask
+prometheus-flask-exporter
+opentelemetry-distro
+opentelemetry-exporter-otlp-proto-http
