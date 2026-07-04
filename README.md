@@ -22,6 +22,9 @@ observability: metrics (Prometheus), log (Loki), và distributed tracing
 
 ## Khởi động
 
+Mặc định Grafana dùng `admin`/`admin`. Muốn đổi mật khẩu, copy `.env.example`
+thành `.env` rồi sửa `GF_SECURITY_ADMIN_PASSWORD` (`.env` không bị commit lên git).
+
 ```bash
 cd observability-lab
 docker compose up -d --build

@@ -8,5 +8,8 @@ infra/terraform/terraform.tfvars
 # Ansible
 infra/ansible/inventory.ini
 
+# Local secrets
+.env
+
 # OS/editor
 .DS_Store

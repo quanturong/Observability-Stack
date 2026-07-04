@@ -87,6 +87,10 @@ Playbook tự động: cài Docker + Compose plugin trên VM, copy `app`,
 `prometheus`, `promtail`, `grafana`, `docker-compose.yml` lên VM, chạy
 `docker compose up -d --build`.
 
+VM có public IP nên nên đổi mật khẩu Grafana mặc định trước khi expose: SSH
+vào VM, tạo file `.env` trong `project_dir` với `GF_SECURITY_ADMIN_PASSWORD=<mật
+khẩu mạnh>`, rồi chạy lại `docker compose up -d` (playbook không tự copy `.env`).
+
 ## Truy cập stack qua IP VM
 
 | Thành phần | URL |
